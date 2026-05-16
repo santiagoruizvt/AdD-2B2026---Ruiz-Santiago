@@ -1,0 +1,70 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook checkpoints and outputs
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# VS Code settings
+.vscode/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Dataset / local data files
+dataset/*.csv
+dataset/*.xlsx
+
+# Python packaging
+pip-wheel-metadata/
+*.whl
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Profiles and caches
+.python-version
+.pytest_cache/
+coverage.xml
+htmlcov/
+pytestdebug.log
+
+# Environment / authentication files
+.env
+.env.*
+
+# Jupyter Notebook checkpoint outputs
+.ipynb_checkpoints
+
+# Backup files
+*.bak
+*.swp
+*.swo
+
+# uv
+uv.lock
